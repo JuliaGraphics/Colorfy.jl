@@ -1,6 +1,6 @@
 name = "Colorfy"
 uuid = "03fe91ce-8ec6-4610-8e8d-e7491ccca690"
-version = "2.2.2"
+version = "2.2.3"
 authors = ["Elias Carvalho <eliascarvdev@gmail.com> and contributors"]
 
 [deps]
@@ -28,7 +28,7 @@ ColorSchemes = "3.24"
 Colors = "0.12, 0.13"
 Dates = "1.10"
 Distributions = "0.25"
-FixedPointNumbers = "0.8"
+FixedPointNumbers = "0.8, 0.9"
 Unitful = "1.19"
 julia = "1.10"
 
